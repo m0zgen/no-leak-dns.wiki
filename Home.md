@@ -27,5 +27,9 @@ Welcome to the `no-leak-dns` wiki! In this repo we are trying to collect Public 
 * Save changes
 * Create PR 
 
-After checks newest added service, PR will reviewed.
+After checks newest added service, PR will be reviewed.
+
+## License
+
+* [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.en)
 
