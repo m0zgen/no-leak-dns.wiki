@@ -21,3 +21,11 @@ Welcome to the `no-leak-dns` wiki! In this repo we are trying to collect Public 
 | [OpenBLD.net](https://openbld.net/) | DoH: `https://doh.openbld.net/dns-query`<br>DoT: `dot.openbld.net` | ✅ | ❌ | ❌ | •  HTTP/2, TLSv1.2, TLSv1.3, GeoDNS<br>•  [How it works](https://openbld.net/docs/overwiew/how-it-works/)|
 | [OpenDNS](https://www.opendns.com/setupguide/) | DoH: `https://doh.opendns.com/dns-query`<br>DoT: `dns.opendns.com` | ✅ | ❓ | ❌ | DNS from Cisco |
 
+## Contribute
+
+* Edit page
+* Save changes
+* Create PR 
+
+After checks newest added service, PR will reviewed.
+
